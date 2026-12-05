@@ -3,7 +3,7 @@ class Solution:
         m = len(grid)
         n = len(grid[0])
         res = 0
-        def landArea(r, c):
+        def landArea(r: int, c: int) -> int:
             grid[r][c] = 0
             d1 = landArea(r - 1, c) if r > 0 and grid[r - 1][c] == 1 else 0
             d2 = landArea(r + 1, c) if r < m - 1 and grid[r + 1][c] == 1 else 0
