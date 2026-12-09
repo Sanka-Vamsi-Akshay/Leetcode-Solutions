@@ -14,7 +14,8 @@ class Solution:
                 node = s.pop()
                 if node in vis: continue
                 vis.add(node)
-                for c in pairs[node]: s.append(c)
+                for c in pairs[node]: 
+                    if c not in vis: s.append(c)
             res.append(len(vis))
             gVis |= vis
         tot = sum(res)
