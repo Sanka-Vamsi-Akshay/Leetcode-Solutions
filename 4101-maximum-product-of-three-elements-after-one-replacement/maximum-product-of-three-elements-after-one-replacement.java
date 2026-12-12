@@ -1,7 +1,6 @@
 class Solution {
     public long maxProduct(int[] nums) {
-        int m1 = Integer.MIN_VALUE;
-        int m2 = Integer.MIN_VALUE;
+        int m1 = 0, m2 = 0;
 
         for(int num : nums){
             if (Math.abs(m1) <= Math.abs(num)){
