@@ -4,7 +4,7 @@ class Solution:
         prev = float("-inf")
         arrows = 0
         for start, end in points:
-            if start <= prev and end >= prev: continue
-            arrows += 1
-            prev = end
+            if start > prev:
+                arrows += 1
+                prev = end
         return arrows
